@@ -1,0 +1,21 @@
+# Python Dependencies for Dynamics Universal Framework
+
+# Robot Framework - Test Automation Framework
+robotframework==7.0.1
+robotframework-appiumlibrary==2.6.1
+
+# Appium Server Dependencies
+Appium-Python-Client==3.2.0
+
+# Supporting Libraries
+requests==2.31.0
+urllib3==2.0.7
+
+# Testing and Reporting
+coverage==7.3.2
+
+# Code Quality
+pylint==3.0.2
+
+# Utilities
+python-dotenv==1.0.0

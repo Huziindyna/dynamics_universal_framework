@@ -1,0 +1,573 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.13.5 on win32)" generated="2025-11-21T00:11:40.402071" rpa="false" schemaversion="5">
+<suite id="s1" name="Lucy &amp; Leo &amp; LeoPlus &amp; Max &amp; DynamicsSupport">
+<suite id="s1-s1" name="Lucy" source="E:\WorkSpace\dynamics_universal_framework\tests\Lucy">
+<suite id="s1-s1-s1" name="Login" source="E:\WorkSpace\dynamics_universal_framework\tests\Lucy\login.robot">
+<kw name="Log" owner="BuiltIn" type="SETUP">
+<msg time="2025-11-21T00:11:40.699600" level="INFO">Starting Lucy Login Tests</msg>
+<arg>Starting Lucy Login Tests</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-21T00:11:40.699368" elapsed="0.000326"/>
+</kw>
+<test id="s1-s1-s1-t1" name="Lucy App Launch" line="28">
+<kw name="Log" owner="BuiltIn" type="SETUP">
+<msg time="2025-11-21T00:11:40.700328" level="INFO">Starting test: Lucy App Launch</msg>
+<arg>Starting test: ${TEST_NAME}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-21T00:11:40.700221" elapsed="0.000143"/>
+</kw>
+<kw name="Open Application With Desired Capabilities" owner="common">
+<kw name="Open Application" owner="AppiumLibrary">
+<arg>${appium_url}</arg>
+<arg>&amp;{desired_caps}</arg>
+<doc>Opens a new application to the given Appium server.
+Capabilities of appium server, Android and iOS,
+Please check https://appium.io/docs/en/2.19/guides/caps/
+| *Option*            | *Man.* | *Description*     |
+| remote_url          | Yes    | Appium server url |
+| alias               | No     | alias             |</doc>
+<status status="PASS" start="2025-11-21T00:11:40.701080" elapsed="7.681729"/>
+</kw>
+<arg>${APPIUM_SERVER_URL}</arg>
+<arg>platformName=${PLATFORM_NAME}</arg>
+<arg>deviceName=${DEVICE_NAME}</arg>
+<arg>appPackage=${LUCY_PACKAGE}</arg>
+<arg>appActivity=${LUCY_ACTIVITY}</arg>
+<arg>automationName=${AUTOMATION_NAME}</arg>
+<arg>autoGrantPermissions=${AUTO_GRANT_PERMISSIONS}</arg>
+<arg>newCommandTimeout=${NEW_COMMAND_TIMEOUT}</arg>
+<doc>Opens the application using provided desired capabilities dictionary</doc>
+<status status="PASS" start="2025-11-21T00:11:40.700541" elapsed="7.682504"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-11-21T00:11:53.384140" level="INFO">Slept 5 seconds.</msg>
+<arg>${APP_LOAD_TIMEOUT}</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-11-21T00:11:48.383370" elapsed="5.000886"/>
+</kw>
+<kw name="Take Screenshot With Label" owner="common">
+<kw name="Capture Page Screenshot" owner="AppiumLibrary">
+<msg time="2025-11-21T00:11:55.978373" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="lucy_app_launch.png"&gt;&lt;img src="lucy_app_launch.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>${label}.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into the log.</doc>
+<status status="PASS" start="2025-11-21T00:11:53.384765" elapsed="2.593847"/>
+</kw>
+<arg>lucy_app_launch</arg>
+<tag>utility</tag>
+<doc>Takes a screenshot with a custom label for reporting</doc>
+<status status="PASS" start="2025-11-21T00:11:53.384507" elapsed="2.594273"/>
+</kw>
+<kw name="Close Application Safely" owner="common" type="TEARDOWN">
+<kw name="Run Keyword And Ignore Error" owner="BuiltIn">
+<kw name="Close Application" owner="AppiumLibrary">
+<doc>Closes the current application and the webdriver session.</doc>
+<status status="PASS" start="2025-11-21T00:11:55.979772" elapsed="2.867163"/>
+</kw>
+<arg>AppiumLibrary.Close Application</arg>
+<doc>Runs the given keyword with the given arguments and ignores possible error.</doc>
+<status status="PASS" start="2025-11-21T00:11:55.979594" elapsed="2.867530"/>
+</kw>
+<tag>cleanup</tag>
+<doc>Safely closes the application with error handling</doc>
+<status status="PASS" start="2025-11-21T00:11:55.979222" elapsed="2.867986"/>
+</kw>
+<doc>Verifies Lucy application launches successfully</doc>
+<tag>critical</tag>
+<tag>launch</tag>
+<tag>lucy</tag>
+<tag>smoke</tag>
+<status status="PASS" start="2025-11-21T00:11:40.699896" elapsed="18.147383"/>
+</test>
+<kw name="Log" owner="BuiltIn" type="TEARDOWN">
+<msg time="2025-11-21T00:11:58.848567" level="INFO">Ending Lucy Login Tests</msg>
+<arg>Ending Lucy Login Tests</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-21T00:11:58.848364" elapsed="0.000245"/>
+</kw>
+<doc>Lucy App - Login Tests
+Tests login functionality for Lucy application
+Target: Android application automation using Appium framework</doc>
+<status status="PASS" start="2025-11-21T00:11:40.431725" elapsed="18.416915"/>
+</suite>
+<suite id="s1-s1-s2" name="Smoke" source="E:\WorkSpace\dynamics_universal_framework\tests\Lucy\smoke.robot">
+<kw name="Log" owner="BuiltIn" type="SETUP">
+<msg time="2025-11-21T00:11:58.853448" level="INFO">Starting Lucy Smoke Test Suite</msg>
+<arg>Starting Lucy Smoke Test Suite</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-21T00:11:58.853324" elapsed="0.000170"/>
+</kw>
+<test id="s1-s1-s2-t1" name="Basic App Launch" line="18">
+<kw name="Log" owner="BuiltIn" type="SETUP">
+<msg time="2025-11-21T00:11:58.854130" level="INFO">Starting test: Basic App Launch</msg>
+<arg>Starting test: ${TEST_NAME}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-21T00:11:58.854018" elapsed="0.000149"/>
+</kw>
+<kw name="Open Application With Desired Capabilities" owner="common">
+<kw name="Open Application" owner="AppiumLibrary">
+<arg>${appium_url}</arg>
+<arg>&amp;{desired_caps}</arg>
+<doc>Opens a new application to the given Appium server.
+Capabilities of appium server, Android and iOS,
+Please check https://appium.io/docs/en/2.19/guides/caps/
+| *Option*            | *Man.* | *Description*     |
+| remote_url          | Yes    | Appium server url |
+| alias               | No     | alias             |</doc>
+<status status="PASS" start="2025-11-21T00:11:58.854934" elapsed="7.376750"/>
+</kw>
+<arg>${APPIUM_SERVER_URL}</arg>
+<arg>platformName=${PLATFORM_NAME}</arg>
+<arg>deviceName=${DEVICE_NAME}</arg>
+<arg>appPackage=${APP_PACKAGE}</arg>
+<arg>appActivity=${APP_ACTIVITY}</arg>
+<arg>automationName=${AUTOMATION_NAME}</arg>
+<arg>autoGrantPermissions=${AUTO_GRANT_PERMISSIONS}</arg>
+<arg>newCommandTimeout=${NEW_COMMAND_TIMEOUT}</arg>
+<doc>Opens the application using provided desired capabilities dictionary</doc>
+<status status="PASS" start="2025-11-21T00:11:58.854380" elapsed="7.377403"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-11-21T00:12:11.232183" level="INFO">Slept 5 seconds.</msg>
+<arg>${APP_LOAD_TIMEOUT}</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-11-21T00:12:06.231924" elapsed="5.000385"/>
+</kw>
+<kw name="Take Screenshot With Label" owner="common">
+<kw name="Capture Page Screenshot" owner="AppiumLibrary">
+<msg time="2025-11-21T00:12:13.710917" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="app_launch_success.png"&gt;&lt;img src="app_launch_success.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>${label}.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into the log.</doc>
+<status status="PASS" start="2025-11-21T00:12:11.232804" elapsed="2.478220"/>
+</kw>
+<arg>app_launch_success</arg>
+<tag>utility</tag>
+<doc>Takes a screenshot with a custom label for reporting</doc>
+<status status="PASS" start="2025-11-21T00:12:11.232548" elapsed="2.478555"/>
+</kw>
+<kw name="Close Application Safely" owner="common" type="TEARDOWN">
+<kw name="Run Keyword And Ignore Error" owner="BuiltIn">
+<kw name="Close Application" owner="AppiumLibrary">
+<doc>Closes the current application and the webdriver session.</doc>
+<status status="PASS" start="2025-11-21T00:12:13.711693" elapsed="2.723941"/>
+</kw>
+<arg>AppiumLibrary.Close Application</arg>
+<doc>Runs the given keyword with the given arguments and ignores possible error.</doc>
+<status status="PASS" start="2025-11-21T00:12:13.711586" elapsed="2.724178"/>
+</kw>
+<tag>cleanup</tag>
+<doc>Safely closes the application with error handling</doc>
+<status status="PASS" start="2025-11-21T00:12:13.711356" elapsed="2.724843"/>
+</kw>
+<doc>Verifies that the Android application launches successfully</doc>
+<tag>critical</tag>
+<tag>launch</tag>
+<tag>smoke</tag>
+<status status="PASS" start="2025-11-21T00:11:58.853597" elapsed="17.582669"/>
+</test>
+<kw name="Log" owner="BuiltIn" type="TEARDOWN">
+<msg time="2025-11-21T00:12:16.437191" level="INFO">Ending Lucy Smoke Test Suite</msg>
+<arg>Ending Lucy Smoke Test Suite</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-21T00:12:16.436982" elapsed="0.000260"/>
+</kw>
+<doc>Lucy Application Smoke Tests
+Tests basic functionality and user login flow
+Target: Android application automation using Appium framework</doc>
+<status status="PASS" start="2025-11-21T00:11:58.849300" elapsed="17.587970"/>
+</suite>
+<status status="PASS" start="2025-11-21T00:11:40.430876" elapsed="36.007195"/>
+</suite>
+<suite id="s1-s2" name="Leo" source="E:\WorkSpace\dynamics_universal_framework\tests\Leo">
+<suite id="s1-s2-s1" name="Login" source="E:\WorkSpace\dynamics_universal_framework\tests\Leo\login.robot">
+<kw name="Log" owner="BuiltIn" type="SETUP">
+<msg time="2025-11-21T00:12:16.461155" level="INFO">Starting Leo Login Tests</msg>
+<arg>Starting Leo Login Tests</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-21T00:12:16.460856" elapsed="0.000413"/>
+</kw>
+<test id="s1-s2-s1-t1" name="Leo App Launch" line="28">
+<kw name="Log" owner="BuiltIn" type="SETUP">
+<msg time="2025-11-21T00:12:16.461872" level="INFO">Starting test: Leo App Launch</msg>
+<arg>Starting test: ${TEST_NAME}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-21T00:12:16.461764" elapsed="0.000144"/>
+</kw>
+<kw name="Open Application With Desired Capabilities" owner="common">
+<kw name="Open Application" owner="AppiumLibrary">
+<arg>${appium_url}</arg>
+<arg>&amp;{desired_caps}</arg>
+<doc>Opens a new application to the given Appium server.
+Capabilities of appium server, Android and iOS,
+Please check https://appium.io/docs/en/2.19/guides/caps/
+| *Option*            | *Man.* | *Description*     |
+| remote_url          | Yes    | Appium server url |
+| alias               | No     | alias             |</doc>
+<status status="PASS" start="2025-11-21T00:12:16.462640" elapsed="7.371903"/>
+</kw>
+<arg>${APPIUM_SERVER_URL}</arg>
+<arg>platformName=${PLATFORM_NAME}</arg>
+<arg>deviceName=${DEVICE_NAME}</arg>
+<arg>appPackage=${LEO_PACKAGE}</arg>
+<arg>appActivity=${LEO_ACTIVITY}</arg>
+<arg>automationName=${AUTOMATION_NAME}</arg>
+<arg>autoGrantPermissions=${AUTO_GRANT_PERMISSIONS}</arg>
+<arg>newCommandTimeout=${NEW_COMMAND_TIMEOUT}</arg>
+<doc>Opens the application using provided desired capabilities dictionary</doc>
+<status status="PASS" start="2025-11-21T00:12:16.462111" elapsed="7.372635"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-11-21T00:12:28.835689" level="INFO">Slept 5 seconds.</msg>
+<arg>${APP_LOAD_TIMEOUT}</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-11-21T00:12:23.835016" elapsed="5.000795"/>
+</kw>
+<kw name="Take Screenshot With Label" owner="common">
+<kw name="Capture Page Screenshot" owner="AppiumLibrary">
+<msg time="2025-11-21T00:12:31.315448" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="leo_app_launch.png"&gt;&lt;img src="leo_app_launch.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>${label}.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into the log.</doc>
+<status status="PASS" start="2025-11-21T00:12:28.836306" elapsed="2.479263"/>
+</kw>
+<arg>leo_app_launch</arg>
+<tag>utility</tag>
+<doc>Takes a screenshot with a custom label for reporting</doc>
+<status status="PASS" start="2025-11-21T00:12:28.836056" elapsed="2.479597"/>
+</kw>
+<kw name="Close Application Safely" owner="common" type="TEARDOWN">
+<kw name="Run Keyword And Ignore Error" owner="BuiltIn">
+<kw name="Close Application" owner="AppiumLibrary">
+<doc>Closes the current application and the webdriver session.</doc>
+<status status="PASS" start="2025-11-21T00:12:31.316241" elapsed="2.670906"/>
+</kw>
+<arg>AppiumLibrary.Close Application</arg>
+<doc>Runs the given keyword with the given arguments and ignores possible error.</doc>
+<status status="PASS" start="2025-11-21T00:12:31.316137" elapsed="2.671190"/>
+</kw>
+<tag>cleanup</tag>
+<doc>Safely closes the application with error handling</doc>
+<status status="PASS" start="2025-11-21T00:12:31.315909" elapsed="2.671519"/>
+</kw>
+<doc>Verifies Leo application launches successfully</doc>
+<tag>critical</tag>
+<tag>launch</tag>
+<tag>leo</tag>
+<tag>smoke</tag>
+<status status="PASS" start="2025-11-21T00:12:16.461409" elapsed="17.526087"/>
+</test>
+<kw name="Log" owner="BuiltIn" type="TEARDOWN">
+<msg time="2025-11-21T00:12:33.988415" level="INFO">Ending Leo Login Tests</msg>
+<arg>Ending Leo Login Tests</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-21T00:12:33.988178" elapsed="0.000279"/>
+</kw>
+<doc>Leo App - Login Tests
+Tests login functionality for Leo application
+Target: Android application automation using Appium framework</doc>
+<status status="PASS" start="2025-11-21T00:12:16.440958" elapsed="17.547533"/>
+</suite>
+<status status="PASS" start="2025-11-21T00:12:16.438526" elapsed="17.550708"/>
+</suite>
+<suite id="s1-s3" name="LeoPlus" source="E:\WorkSpace\dynamics_universal_framework\tests\LeoPlus">
+<suite id="s1-s3-s1" name="Login" source="E:\WorkSpace\dynamics_universal_framework\tests\LeoPlus\login.robot">
+<kw name="Log" owner="BuiltIn" type="SETUP">
+<msg time="2025-11-21T00:12:33.997346" level="INFO">Starting LeoPlus Login Tests</msg>
+<arg>Starting LeoPlus Login Tests</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-21T00:12:33.997149" elapsed="0.000285"/>
+</kw>
+<test id="s1-s3-s1-t1" name="LeoPlus App Launch" line="27">
+<kw name="Log" owner="BuiltIn" type="SETUP">
+<msg time="2025-11-21T00:12:33.998063" level="INFO">Starting test: LeoPlus App Launch</msg>
+<arg>Starting test: ${TEST_NAME}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-21T00:12:33.997959" elapsed="0.000138"/>
+</kw>
+<kw name="Open Application With Desired Capabilities" owner="common">
+<kw name="Open Application" owner="AppiumLibrary">
+<arg>${appium_url}</arg>
+<arg>&amp;{desired_caps}</arg>
+<doc>Opens a new application to the given Appium server.
+Capabilities of appium server, Android and iOS,
+Please check https://appium.io/docs/en/2.19/guides/caps/
+| *Option*            | *Man.* | *Description*     |
+| remote_url          | Yes    | Appium server url |
+| alias               | No     | alias             |</doc>
+<status status="PASS" start="2025-11-21T00:12:33.998804" elapsed="6.786185"/>
+</kw>
+<arg>${APPIUM_SERVER_URL}</arg>
+<arg>platformName=${PLATFORM_NAME}</arg>
+<arg>deviceName=${DEVICE_NAME}</arg>
+<arg>appPackage=${LEOPLUS_PACKAGE}</arg>
+<arg>appActivity=${LEOPLUS_ACTIVITY}</arg>
+<arg>automationName=${AUTOMATION_NAME}</arg>
+<arg>autoGrantPermissions=${AUTO_GRANT_PERMISSIONS}</arg>
+<arg>newCommandTimeout=${NEW_COMMAND_TIMEOUT}</arg>
+<doc>Opens the application using provided desired capabilities dictionary</doc>
+<status status="PASS" start="2025-11-21T00:12:33.998294" elapsed="6.786918"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-11-21T00:12:45.786254" level="INFO">Slept 5 seconds.</msg>
+<arg>${APP_LOAD_TIMEOUT}</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-11-21T00:12:40.785494" elapsed="5.000877"/>
+</kw>
+<kw name="Take Screenshot With Label" owner="common">
+<kw name="Capture Page Screenshot" owner="AppiumLibrary">
+<msg time="2025-11-21T00:12:48.294327" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="leopplus_app_launch.png"&gt;&lt;img src="leopplus_app_launch.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>${label}.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into the log.</doc>
+<status status="PASS" start="2025-11-21T00:12:45.786854" elapsed="2.507798"/>
+</kw>
+<arg>leopplus_app_launch</arg>
+<tag>utility</tag>
+<doc>Takes a screenshot with a custom label for reporting</doc>
+<status status="PASS" start="2025-11-21T00:12:45.786599" elapsed="2.508167"/>
+</kw>
+<kw name="Close Application Safely" owner="common" type="TEARDOWN">
+<kw name="Run Keyword And Ignore Error" owner="BuiltIn">
+<kw name="Close Application" owner="AppiumLibrary">
+<doc>Closes the current application and the webdriver session.</doc>
+<status status="PASS" start="2025-11-21T00:12:48.295807" elapsed="2.693212"/>
+</kw>
+<arg>AppiumLibrary.Close Application</arg>
+<doc>Runs the given keyword with the given arguments and ignores possible error.</doc>
+<status status="PASS" start="2025-11-21T00:12:48.295628" elapsed="2.693529"/>
+</kw>
+<tag>cleanup</tag>
+<doc>Safely closes the application with error handling</doc>
+<status status="PASS" start="2025-11-21T00:12:48.295167" elapsed="2.694090"/>
+</kw>
+<doc>Verifies LeoPlus application launches successfully</doc>
+<tag>critical</tag>
+<tag>launch</tag>
+<tag>leopplus</tag>
+<tag>smoke</tag>
+<status status="PASS" start="2025-11-21T00:12:33.997559" elapsed="16.991776"/>
+</test>
+<kw name="Log" owner="BuiltIn" type="TEARDOWN">
+<msg time="2025-11-21T00:12:50.990256" level="INFO">Ending LeoPlus Login Tests</msg>
+<arg>Ending LeoPlus Login Tests</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-21T00:12:50.990041" elapsed="0.000254"/>
+</kw>
+<doc>LeoPlus App - Login Tests
+Tests login functionality for LeoPlus application
+Target: Android application automation using Appium framework</doc>
+<status status="PASS" start="2025-11-21T00:12:33.991740" elapsed="16.998583"/>
+</suite>
+<status status="PASS" start="2025-11-21T00:12:33.989674" elapsed="17.001229"/>
+</suite>
+<suite id="s1-s4" name="Max" source="E:\WorkSpace\dynamics_universal_framework\tests\Max">
+<suite id="s1-s4-s1" name="Login" source="E:\WorkSpace\dynamics_universal_framework\tests\Max\login.robot">
+<kw name="Log" owner="BuiltIn" type="SETUP">
+<msg time="2025-11-21T00:12:50.996883" level="INFO">Starting Max Login Tests</msg>
+<arg>Starting Max Login Tests</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-21T00:12:50.996813" elapsed="0.000105"/>
+</kw>
+<test id="s1-s4-s1-t1" name="Max App Launch" line="27">
+<kw name="Log" owner="BuiltIn" type="SETUP">
+<msg time="2025-11-21T00:12:50.997363" level="INFO">Starting test: Max App Launch</msg>
+<arg>Starting test: ${TEST_NAME}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-21T00:12:50.997268" elapsed="0.000131"/>
+</kw>
+<kw name="Open Application With Desired Capabilities" owner="common">
+<kw name="Open Application" owner="AppiumLibrary">
+<arg>${appium_url}</arg>
+<arg>&amp;{desired_caps}</arg>
+<doc>Opens a new application to the given Appium server.
+Capabilities of appium server, Android and iOS,
+Please check https://appium.io/docs/en/2.19/guides/caps/
+| *Option*            | *Man.* | *Description*     |
+| remote_url          | Yes    | Appium server url |
+| alias               | No     | alias             |</doc>
+<status status="PASS" start="2025-11-21T00:12:50.998106" elapsed="7.016209"/>
+</kw>
+<arg>${APPIUM_SERVER_URL}</arg>
+<arg>platformName=${PLATFORM_NAME}</arg>
+<arg>deviceName=${DEVICE_NAME}</arg>
+<arg>appPackage=${MAX_PACKAGE}</arg>
+<arg>appActivity=${MAX_ACTIVITY}</arg>
+<arg>automationName=${AUTOMATION_NAME}</arg>
+<arg>autoGrantPermissions=${AUTO_GRANT_PERMISSIONS}</arg>
+<arg>newCommandTimeout=${NEW_COMMAND_TIMEOUT}</arg>
+<doc>Opens the application using provided desired capabilities dictionary</doc>
+<status status="PASS" start="2025-11-21T00:12:50.997577" elapsed="7.016861"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-11-21T00:13:03.015086" level="INFO">Slept 5 seconds.</msg>
+<arg>${APP_LOAD_TIMEOUT}</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-11-21T00:12:58.014605" elapsed="5.000602"/>
+</kw>
+<kw name="Take Screenshot With Label" owner="common">
+<kw name="Capture Page Screenshot" owner="AppiumLibrary">
+<msg time="2025-11-21T00:13:05.508012" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="max_app_launch.png"&gt;&lt;img src="max_app_launch.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>${label}.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into the log.</doc>
+<status status="PASS" start="2025-11-21T00:13:03.015666" elapsed="2.492522"/>
+</kw>
+<arg>max_app_launch</arg>
+<tag>utility</tag>
+<doc>Takes a screenshot with a custom label for reporting</doc>
+<status status="PASS" start="2025-11-21T00:13:03.015431" elapsed="2.492864"/>
+</kw>
+<kw name="Close Application Safely" owner="common" type="TEARDOWN">
+<kw name="Run Keyword And Ignore Error" owner="BuiltIn">
+<kw name="Close Application" owner="AppiumLibrary">
+<doc>Closes the current application and the webdriver session.</doc>
+<status status="PASS" start="2025-11-21T00:13:05.509075" elapsed="2.773394"/>
+</kw>
+<arg>AppiumLibrary.Close Application</arg>
+<doc>Runs the given keyword with the given arguments and ignores possible error.</doc>
+<status status="PASS" start="2025-11-21T00:13:05.508962" elapsed="2.773653"/>
+</kw>
+<tag>cleanup</tag>
+<doc>Safely closes the application with error handling</doc>
+<status status="PASS" start="2025-11-21T00:13:05.508689" elapsed="2.774010"/>
+</kw>
+<doc>Verifies Max application launches successfully</doc>
+<tag>critical</tag>
+<tag>launch</tag>
+<tag>max</tag>
+<tag>smoke</tag>
+<status status="PASS" start="2025-11-21T00:12:50.996972" elapsed="17.285799"/>
+</test>
+<kw name="Log" owner="BuiltIn" type="TEARDOWN">
+<msg time="2025-11-21T00:13:08.283693" level="INFO">Ending Max Login Tests</msg>
+<arg>Ending Max Login Tests</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-21T00:13:08.283475" elapsed="0.000269"/>
+</kw>
+<doc>Max App - Login Tests
+Tests login functionality for Max application
+Target: Android application automation using Appium framework</doc>
+<status status="PASS" start="2025-11-21T00:12:50.992310" elapsed="17.291470"/>
+</suite>
+<status status="PASS" start="2025-11-21T00:12:50.991204" elapsed="17.293265"/>
+</suite>
+<suite id="s1-s5" name="DynamicsSupport" source="E:\WorkSpace\dynamics_universal_framework\tests\DynamicsSupport">
+<suite id="s1-s5-s1" name="Login" source="E:\WorkSpace\dynamics_universal_framework\tests\DynamicsSupport\login.robot">
+<kw name="Log" owner="BuiltIn" type="SETUP">
+<msg time="2025-11-21T00:13:08.299676" level="INFO">Starting Dynamics Support Login Tests</msg>
+<arg>Starting Dynamics Support Login Tests</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-21T00:13:08.299481" elapsed="0.000270"/>
+</kw>
+<test id="s1-s5-s1-t1" name="Dynamics Support App Launch" line="27">
+<kw name="Log" owner="BuiltIn" type="SETUP">
+<msg time="2025-11-21T00:13:08.300367" level="INFO">Starting test: Dynamics Support App Launch</msg>
+<arg>Starting test: ${TEST_NAME}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-21T00:13:08.300246" elapsed="0.000157"/>
+</kw>
+<kw name="Open Application With Desired Capabilities" owner="common">
+<kw name="Open Application" owner="AppiumLibrary">
+<arg>${appium_url}</arg>
+<arg>&amp;{desired_caps}</arg>
+<doc>Opens a new application to the given Appium server.
+Capabilities of appium server, Android and iOS,
+Please check https://appium.io/docs/en/2.19/guides/caps/
+| *Option*            | *Man.* | *Description*     |
+| remote_url          | Yes    | Appium server url |
+| alias               | No     | alias             |</doc>
+<status status="PASS" start="2025-11-21T00:13:08.301195" elapsed="7.226215"/>
+</kw>
+<arg>${APPIUM_SERVER_URL}</arg>
+<arg>platformName=${PLATFORM_NAME}</arg>
+<arg>deviceName=${DEVICE_NAME}</arg>
+<arg>appPackage=${SUPPORT_PACKAGE}</arg>
+<arg>appActivity=${SUPPORT_ACTIVITY}</arg>
+<arg>automationName=${AUTOMATION_NAME}</arg>
+<arg>autoGrantPermissions=${AUTO_GRANT_PERMISSIONS}</arg>
+<arg>newCommandTimeout=${NEW_COMMAND_TIMEOUT}</arg>
+<doc>Opens the application using provided desired capabilities dictionary</doc>
+<status status="PASS" start="2025-11-21T00:13:08.300636" elapsed="7.227190"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-11-21T00:13:20.529148" level="INFO">Slept 5 seconds.</msg>
+<arg>${APP_LOAD_TIMEOUT}</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-11-21T00:13:15.528589" elapsed="5.000676"/>
+</kw>
+<kw name="Take Screenshot With Label" owner="common">
+<kw name="Capture Page Screenshot" owner="AppiumLibrary">
+<msg time="2025-11-21T00:13:23.035095" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="support_app_launch.png"&gt;&lt;img src="support_app_launch.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>${label}.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into the log.</doc>
+<status status="PASS" start="2025-11-21T00:13:20.529756" elapsed="2.505464"/>
+</kw>
+<arg>support_app_launch</arg>
+<tag>utility</tag>
+<doc>Takes a screenshot with a custom label for reporting</doc>
+<status status="PASS" start="2025-11-21T00:13:20.529497" elapsed="2.505811"/>
+</kw>
+<kw name="Close Application Safely" owner="common" type="TEARDOWN">
+<kw name="Run Keyword And Ignore Error" owner="BuiltIn">
+<kw name="Close Application" owner="AppiumLibrary">
+<doc>Closes the current application and the webdriver session.</doc>
+<status status="PASS" start="2025-11-21T00:13:23.035919" elapsed="2.742857"/>
+</kw>
+<arg>AppiumLibrary.Close Application</arg>
+<doc>Runs the given keyword with the given arguments and ignores possible error.</doc>
+<status status="PASS" start="2025-11-21T00:13:23.035812" elapsed="2.743190"/>
+</kw>
+<tag>cleanup</tag>
+<doc>Safely closes the application with error handling</doc>
+<status status="PASS" start="2025-11-21T00:13:23.035576" elapsed="2.743565"/>
+</kw>
+<doc>Verifies Dynamics Support application launches successfully</doc>
+<tag>critical</tag>
+<tag>launch</tag>
+<tag>smoke</tag>
+<tag>support</tag>
+<status status="PASS" start="2025-11-21T00:13:08.299840" elapsed="17.479387"/>
+</test>
+<kw name="Log" owner="BuiltIn" type="TEARDOWN">
+<msg time="2025-11-21T00:13:25.780528" level="INFO">Ending Dynamics Support Login Tests</msg>
+<arg>Ending Dynamics Support Login Tests</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-21T00:13:25.780247" elapsed="0.000345"/>
+</kw>
+<doc>Dynamics Support App - Login Tests
+Tests login functionality for Dynamics Support application
+Target: Android application automation using Appium framework</doc>
+<status status="PASS" start="2025-11-21T00:13:08.286511" elapsed="17.494119"/>
+</suite>
+<status status="PASS" start="2025-11-21T00:13:08.284827" elapsed="17.496690"/>
+</suite>
+<status status="PASS" start="2025-11-21T00:11:40.403696" elapsed="105.378410"/>
+</suite>
+<statistics>
+<total>
+<stat pass="6" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="6" fail="0" skip="0">critical</stat>
+<stat pass="6" fail="0" skip="0">launch</stat>
+<stat pass="1" fail="0" skip="0">leo</stat>
+<stat pass="1" fail="0" skip="0">leopplus</stat>
+<stat pass="1" fail="0" skip="0">lucy</stat>
+<stat pass="1" fail="0" skip="0">max</stat>
+<stat pass="6" fail="0" skip="0">smoke</stat>
+<stat pass="1" fail="0" skip="0">support</stat>
+</tag>
+<suite>
+<stat name="Lucy &amp; Leo &amp; LeoPlus &amp; Max &amp; DynamicsSupport" id="s1" pass="6" fail="0" skip="0">Lucy &amp; Leo &amp; LeoPlus &amp; Max &amp; DynamicsSupport</stat>
+<stat name="Lucy" id="s1-s1" pass="2" fail="0" skip="0">Lucy &amp; Leo &amp; LeoPlus &amp; Max &amp; DynamicsSupport.Lucy</stat>
+<stat name="Login" id="s1-s1-s1" pass="1" fail="0" skip="0">Lucy &amp; Leo &amp; LeoPlus &amp; Max &amp; DynamicsSupport.Lucy.Login</stat>
+<stat name="Smoke" id="s1-s1-s2" pass="1" fail="0" skip="0">Lucy &amp; Leo &amp; LeoPlus &amp; Max &amp; DynamicsSupport.Lucy.Smoke</stat>
+<stat name="Leo" id="s1-s2" pass="1" fail="0" skip="0">Lucy &amp; Leo &amp; LeoPlus &amp; Max &amp; DynamicsSupport.Leo</stat>
+<stat name="Login" id="s1-s2-s1" pass="1" fail="0" skip="0">Lucy &amp; Leo &amp; LeoPlus &amp; Max &amp; DynamicsSupport.Leo.Login</stat>
+<stat name="LeoPlus" id="s1-s3" pass="1" fail="0" skip="0">Lucy &amp; Leo &amp; LeoPlus &amp; Max &amp; DynamicsSupport.LeoPlus</stat>
+<stat name="Login" id="s1-s3-s1" pass="1" fail="0" skip="0">Lucy &amp; Leo &amp; LeoPlus &amp; Max &amp; DynamicsSupport.LeoPlus.Login</stat>
+<stat name="Max" id="s1-s4" pass="1" fail="0" skip="0">Lucy &amp; Leo &amp; LeoPlus &amp; Max &amp; DynamicsSupport.Max</stat>
+<stat name="Login" id="s1-s4-s1" pass="1" fail="0" skip="0">Lucy &amp; Leo &amp; LeoPlus &amp; Max &amp; DynamicsSupport.Max.Login</stat>
+<stat name="DynamicsSupport" id="s1-s5" pass="1" fail="0" skip="0">Lucy &amp; Leo &amp; LeoPlus &amp; Max &amp; DynamicsSupport.DynamicsSupport</stat>
+<stat name="Login" id="s1-s5-s1" pass="1" fail="0" skip="0">Lucy &amp; Leo &amp; LeoPlus &amp; Max &amp; DynamicsSupport.DynamicsSupport.Login</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

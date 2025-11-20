@@ -1,0 +1,82 @@
+{
+  "timestamp": "2025-11-20 21:32:22",
+  "identified_fields": {
+    "username": null,
+    "password": null
+  },
+  "all_edit_fields": [
+    {
+      "index": 1,
+      "info": {
+        "tag": null,
+        "text": "Username",
+        "resource_id": "null",
+        "class": "android.widget.EditText",
+        "content_desc": "null",
+        "enabled": true,
+        "visible": true
+      },
+      "xpath": "//android.widget.EditText[@text='Username']"
+    },
+    {
+      "index": 2,
+      "info": {
+        "tag": null,
+        "text": "Password",
+        "resource_id": "null",
+        "class": "android.widget.EditText",
+        "content_desc": "null",
+        "enabled": true,
+        "visible": true
+      },
+      "xpath": "//android.widget.EditText[@text='Password']"
+    }
+  ],
+  "all_buttons": [
+    {
+      "index": 1,
+      "info": {
+        "tag": null,
+        "text": "Username",
+        "resource_id": "null",
+        "class": "android.widget.EditText",
+        "content_desc": "null",
+        "enabled": true,
+        "visible": true
+      },
+      "xpath": "//android.widget.EditText[@text='Username']"
+    },
+    {
+      "index": 2,
+      "info": {
+        "tag": null,
+        "text": "Password",
+        "resource_id": "null",
+        "class": "android.widget.EditText",
+        "content_desc": "null",
+        "enabled": true,
+        "visible": true
+      },
+      "xpath": "//android.widget.EditText[@text='Password']"
+    },
+    {
+      "index": 3,
+      "info": {
+        "tag": "Login",
+        "text": "",
+        "resource_id": "null",
+        "class": "android.view.ViewGroup",
+        "content_desc": "Login",
+        "enabled": true,
+        "visible": true
+      },
+      "xpath": "//android.view.ViewGroup[@content-desc='Login']"
+    }
+  ],
+  "next_steps": [
+    "1. Review the identified fields above",
+    "2. Update resources/variables.robot with correct locators",
+    "3. Re-run the smoke tests",
+    "4. If tests still fail, manually inspect in Appium Inspector"
+  ]
+}

@@ -1,0 +1,117 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Virtual Environments
+.env
+.venv
+venv/
+env/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+
+# Robot Framework
+.robot
+output.xml
+log.html
+report.html
+debug.log
+
+# Test Results (keep results folder structure but ignore specific files)
+results/*.xml
+results/*.log
+results/report.html
+results/log.html
+
+# Node/Appium
+node_modules/
+package-lock.json
+npm-debug.log
+appium.log
+
+# OS
+.DS_Store
+Thumbs.db
+*.bak
+*.tmp
+
+# Credentials & Sensitive Data
+.secrets
+.env.local
+config.local.json
+
+# APK files (optional - uncomment if you want to exclude APKs)
+# apps/*.apk
+
+# IDE specific files
+.project
+.pydevproject
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+# Android
+.gradle/
+build/
+*.apk
+*.ap_
+*.aab
+
+# CI/CD
+.github/workflows/secrets
+
+# Coverage
+htmlcov/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.temp
+*.tmp
+*.swp
+*.swo
+*~
